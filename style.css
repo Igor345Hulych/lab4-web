@@ -1,0 +1,279 @@
+:root {
+    --text-main: #000000;
+    --text-muted: #666666;
+    --accent-green: #4A5D23;
+    --bg-white: #ffffff;
+    --border-light: #eaeaea;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-white);
+    color: var(--text-main);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.header {
+    padding: 30px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo strong {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: var(--accent-green);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 0 0;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 130px;
+    line-height: 1;
+    letter-spacing: -3px;
+    margin-bottom: 60px;
+}
+
+.hero-image {
+    width: 100%;
+    padding: 0 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.partners {
+    padding: 60px 0;
+}
+
+.partners-container {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border-light);
+    padding-bottom: 60px;
+}
+
+.partners-label {
+    font-size: 13px;
+    color: var(--text-muted);
+    min-width: 100px;
+}
+
+.partners-logos {
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.partners-logos img {
+    height: 50px;
+    opacity: 0.5;
+    filter: grayscale(100%);
+}
+
+.benefits {
+    padding: 80px 0;
+}
+
+.section-subtitle {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    display: block;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.section-desc {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 60px;
+    max-width: 400px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    border-top: 1px solid var(--border-light);
+    padding-top: 60px;
+}
+
+.benefit-card img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 24px;
+    object-fit: contain;
+}
+
+.benefit-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.benefit-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.landscape {
+    padding-bottom: 80px;
+}
+
+.landscape-img {
+    width: 100%;
+    display: block;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.footer {
+    padding: 40px 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-light);
+}
+
+.benefit-card {
+    position: relative;
+}
+
+.scroll-top-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 48px;
+    height: 48px;
+    background-color: var(--accent-green);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+    background-color: #3a4a1a;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.nav a {
+    position: relative;
+}
+
+.nav a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--accent-green);
+    transform: scaleX(0);
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav a:hover::after {
+    transform: scaleX(1);
+}
+
+.benefit-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes pulse-green {
+    0%   { box-shadow: 0 0 0 0 rgba(74, 93, 35, 0.6); }
+    70%  { box-shadow: 0 0 0 14px rgba(74, 93, 35, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(74, 93, 35, 0); }
+}
+
+.btn-primary {
+    animation: pulse-green 2s infinite;
+}
+
+.benefit-card {
+    perspective: 1000px;
+}
+
+.benefit-card img {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.benefit-card:hover img {
+    transform: rotateY(360deg) scale(1.1);
+}
